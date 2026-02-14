@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Spaghetti Carbonara",
+    "description": "Classic Italian pasta dish with eggs, cheese, pancetta, and black pepper",
+    "imageUrl": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=500",
+    "prepTime": "15 mins",
+    "cookTime": "20 mins",
+    "servings": 4,
+    "ingredients": [
+      {"name": "Spaghetti", "quantity": "400", "unit": "g"},
+      {"name": "Pancetta", "quantity": "200", "unit": "g"},
+      {"name": "Eggs", "quantity": "4", "unit": "large"},
+      {"name": "Parmesan cheese", "quantity": "100", "unit": "g"},
+      {"name": "Black pepper", "quantity": "1", "unit": "tsp"},
+      {"name": "Salt", "quantity": "1", "unit": "tsp"}
+    ],
+    "steps": [
+      "Bring a large pot of salted water to boil and cook spaghetti according to package instructions",
+      "While pasta cooks, fry pancetta in a large pan until crispy",
+      "In a bowl, whisk eggs with grated Parmesan and black pepper",
+      "Drain pasta, reserving some pasta water",
+      "Quickly toss hot pasta with pancetta, then remove from heat",
+      "Stir in egg mixture, adding pasta water if needed for creaminess",
+      "Serve immediately with extra black pepper and Parmesan"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Chicken Tikka Masala",
+    "description": "Creamy and flavorful Indian curry with grilled chicken chunks",
+    "imageUrl": "https://images.unsplash.com/photo-1565557623262-b1caccd2c13b?w=500",
+    "prepTime": "30 mins",
+    "cookTime": "45 mins",
+    "servings": 6,
+    "ingredients": [
+      {"name": "Chicken breast", "quantity": "800", "unit": "g"},
+      {"name": "Yogurt", "quantity": "200", "unit": "ml"},
+      {"name": "Garam masala", "quantity": "2", "unit": "tbsp"},
+      {"name": "Tomato puree", "quantity": "400", "unit": "ml"},
+      {"name": "Heavy cream", "quantity": "200", "unit": "ml"},
+      {"name": "Onion", "quantity": "2", "unit": "medium"},
+      {"name": "Garlic", "quantity": "4", "unit": "cloves"},
+      {"name": "Ginger", "quantity": "1", "unit": "inch"}
+    ],
+    "steps": [
+      "Marinate chicken in yogurt and spices for at least 2 hours",
+      "Grill or bake chicken until charred and cooked through",
+      "Sauté onions, garlic, and ginger until golden",
+      "Add tomato puree and spices, cook until oil separates",
+      "Add cream and simmer for 10 minutes",
+      "Add grilled chicken and simmer for another 5 minutes",
+      "Garnish with fresh cilantro and serve with rice or naan"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Margherita Pizza",
+    "description": "Simple and delicious Italian pizza with fresh basil and mozzarella",
+    "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500",
+    "prepTime": "20 mins",
+    "cookTime": "15 mins",
+    "servings": 2,
+    "ingredients": [
+      {"name": "Pizza dough", "quantity": "250", "unit": "g"},
+      {"name": "Tomato sauce", "quantity": "100", "unit": "ml"},
+      {"name": "Fresh mozzarella", "quantity": "200", "unit": "g"},
+      {"name": "Fresh basil", "quantity": "10", "unit": "leaves"},
+      {"name": "Olive oil", "quantity": "2", "unit": "tbsp"},
+      {"name": "Salt", "quantity": "1", "unit": "tsp"}
+    ],
+    "steps": [
+      "Preheat oven to its highest setting (usually 250°C/480°F)",
+      "Roll out pizza dough to desired thickness",
+      "Spread tomato sauce evenly over dough",
+      "Tear mozzarella into pieces and distribute over sauce",
+      "Drizzle with olive oil and season with salt",
+      "Bake for 10-15 minutes until crust is golden and cheese is bubbly",
+      "Top with fresh basil leaves before serving"
+    ]
+  }
+]
